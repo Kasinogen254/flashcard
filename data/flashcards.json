@@ -1,0 +1,342 @@
+[
+  {
+    "question": "What is the formal definition of a Mobile Application?",
+    "answer": "A software application specifically engineered to execute on portable hardware devices like smartphones and tablet computers."
+  },
+  {
+    "question": "What does the Mobile Application Development Architecture establish?",
+    "answer": "The comprehensive set of rules, underlying principles, and established patterns that govern the design and structure of a mobile application."
+  },
+  {
+    "question": "What are the two major platform ecosystems that mobile developers predominantly target?",
+    "answer": "The Android operating system and the iOS operating system."
+  },
+  {
+    "question": "What is the most significant distinction between mobile and desktop applications?",
+    "answer": "Portability, as mobile apps are designed for ubiquitous access on the go, while desktop apps are tied to stationary hardware."
+  },
+  {
+    "question": "List three key resource constraints mobile applications must be optimized for.",
+    "answer": "Battery life, processing power, and memory."
+  },
+  {
+    "question": "How do mobile apps provide a Rich User Experience?",
+    "answer": "By integrating seamlessly with the device's native hardware and software features, such as GPS, camera, and sensors."
+  },
+  {
+    "question": "What mobile application feature allows businesses to send real-time updates and personalized communications directly to users?",
+    "answer": "Push notifications."
+  },
+  {
+    "question": "In _____ development, separate, dedicated applications are constructed for each specific mobile platform (e.g., iOS or Android).",
+    "answer": "Native"
+  },
+  {
+    "question": "What is the principal advantage of native mobile development?",
+    "answer": "It provides the best-in-class performance and full, unrestricted access to all device features and platform APIs."
+  },
+  {
+    "question": "What is the main operational constraint of native development?",
+    "answer": "The requirement to maintain and update distinct codebases for each operating system, which increases time and cost."
+  },
+  {
+    "question": "What development approach allows writing a single, unified codebase that can be deployed across multiple platforms?",
+    "answer": "Cross-Platform Development."
+  },
+  {
+    "question": "What is a potential trade-off when using cross-platform development tools?",
+    "answer": "The resulting applications may experience performance limitations or restricted access to the full suite of native device features."
+  },
+  {
+    "question": "What are Mobile Web Applications fundamentally?",
+    "answer": "Websites that have been expertly designed and optimized for high responsiveness when viewed via a mobile browser."
+  },
+  {
+    "question": "Which development approach does not require installation or submission to an app store?",
+    "answer": "Web Applications."
+  },
+  {
+    "question": "_____ represent an advanced iteration of web applications, leveraging modern web capabilities to deliver an integrated, app-like experience.",
+    "answer": "Progressive Web Applications (PWAs)"
+  },
+  {
+    "question": "What feature of Progressive Web Apps (PWAs) helps bridge the experiential gap with native apps?",
+    "answer": "Features like offline functionality and the ability to be added to the user's home screen."
+  },
+  {
+    "question": "What is the contemporary standard programming language for iOS development?",
+    "answer": "Swift."
+  },
+  {
+    "question": "What are the two dominant programming languages for Android application logic?",
+    "answer": "Kotlin and Java."
+  },
+  {
+    "question": "The _____ programming paradigm centers on defining a linear, sequential set of instructions that operate on data.",
+    "answer": "Procedural"
+  },
+  {
+    "question": "In Object-Oriented Programming (OOP), what is a 'class'?",
+    "answer": "A blueprint that tightly encapsulates both data (attributes) and the functions (methods) that operate on that data."
+  },
+  {
+    "question": "What are the three key tenets of Object-Oriented Programming (OOP)?",
+    "answer": "Encapsulation, inheritance, and polymorphism."
+  },
+  {
+    "question": "Why is OOP the preferred methodology in modern mobile development?",
+    "answer": "It offers superior modularity, reusability, and easier long-term maintenance, which is critical for resource-constrained environments."
+  },
+  {
+    "question": "At the lowest architectural layer, the Android operating system utilizes the _____.",
+    "answer": "Linux Kernel"
+  },
+  {
+    "question": "What is the name of the managed environment in Android responsible for executing the application's bytecode?",
+    "answer": "Android Runtime (ART)."
+  },
+  {
+    "question": "What type of compilation does the Android Runtime (ART) use to improve performance?",
+    "answer": "Ahead-Of-Time (AOT) compilation."
+  },
+  {
+    "question": "When does Ahead-Of-Time (AOT) compilation convert application code into native machine code?",
+    "answer": "During the application's installation process."
+  },
+  {
+    "question": "What is the name of the crucial XML configuration file that serves as the definitive blueprint for an entire Android application?",
+    "answer": "AndroidManifest.xml."
+  },
+  {
+    "question": "What must be declared in the AndroidManifest.xml for the system to be able to launch or interact with them?",
+    "answer": "All essential application components: activities, services, broadcast receivers, and content providers."
+  },
+  {
+    "question": "What information in the AndroidManifest.xml allows app stores to filter an application's availability to compatible devices?",
+    "answer": "The hardware and software features necessary for operation, such as `minSdkVersion`."
+  },
+  {
+    "question": "Which of the four main Android components represents a single screen with a user interface?",
+    "answer": "Activity."
+  },
+  {
+    "question": "Which Android component is designed to run in the background to perform long-running operations without a UI?",
+    "answer": "Service."
+  },
+  {
+    "question": "What is the primary function of a Broadcast Receiver in Android?",
+    "answer": "To respond to system-wide broadcast announcements or custom application broadcasts, such as 'battery low'."
+  },
+  {
+    "question": "Which Android component manages access to a structured set of data, facilitating secure data sharing between applications?",
+    "answer": "Content Provider."
+  },
+  {
+    "question": "What is the first callback method called when an Android Activity is created?",
+    "answer": "onCreate()."
+  },
+  {
+    "question": "In which Activity lifecycle callback method is the UI inflated and initialized?",
+    "answer": "onCreate()."
+  },
+  {
+    "question": "The _____ callback is triggered when an Activity becomes visible to the user.",
+    "answer": "onStart()"
+  },
+  {
+    "question": "Which Activity lifecycle callback is called when the activity gains user input focus and becomes fully interactive?",
+    "answer": "onResume()."
+  },
+  {
+    "question": "In which Activity lifecycle callback should you save persistent data or stop resource-intensive tasks as the user is leaving the activity?",
+    "answer": "onPause()."
+  },
+  {
+    "question": "The _____ callback is triggered when an Activity is no longer visible to the user.",
+    "answer": "onStop()"
+  },
+  {
+    "question": "Which Activity lifecycle method is the final call before the activity is removed from memory?",
+    "answer": "onDestroy()."
+  },
+  {
+    "question": "What is the fundamental message object used in the Android system to facilitate communication between components?",
+    "answer": "Intent."
+  },
+  {
+    "question": "An _____ Intent specifies the exact component to be started, such as navigating from one specific activity to another.",
+    "answer": "Explicit"
+  },
+  {
+    "question": "An _____ Intent specifies an action to be performed, allowing the OS to find the most appropriate component to handle it.",
+    "answer": "Implicit"
+  },
+  {
+    "question": "What is the basic building block of the Android user interface, representing a rectangular area on the screen?",
+    "answer": "A View."
+  },
+  {
+    "question": "A _____ is a specialized type of View that functions as a container to hold and arrange other Views.",
+    "answer": "ViewGroup."
+  },
+  {
+    "question": "Which Android layout arranges all its child components in a single dimension, either horizontally or vertically?",
+    "answer": "LinearLayout."
+  },
+  {
+    "question": "Which Android layout allows child elements to be positioned based on predefined relationships to each other or to the parent container?",
+    "answer": "RelativeLayout."
+  },
+  {
+    "question": "What is the modern, highly flexible layout manager in Android that uses a system of constraints and helps flatten the view hierarchy for better performance?",
+    "answer": "ConstraintLayout."
+  },
+  {
+    "question": "Which UI selection controls must be enclosed within a RadioGroup to enforce that only one option can be selected at a time?",
+    "answer": "Radio Buttons."
+  },
+  {
+    "question": "Which UI control provides a compact, dropdown list from which the user can select a single item?",
+    "answer": "A Spinner."
+  },
+  {
+    "question": "Which UI selection control is used when the user needs to select zero, one, or multiple options from a set?",
+    "answer": "A Checkbox."
+  },
+  {
+    "question": "Which navigation pattern houses secondary links in a panel that is revealed from the side of the screen, often accessed via a 'hamburger' icon?",
+    "answer": "Drawer Navigation."
+  },
+  {
+    "question": "In the Android project structure, the _____ directory contains all non-code assets and files used by the application.",
+    "answer": "res/"
+  },
+  {
+    "question": "Which subdirectory within `res/` contains XML files that define the structure of the user interface?",
+    "answer": "res/layout/."
+  },
+  {
+    "question": "Which subdirectory within `res/` stores visual elements like bitmap images and XML definitions for shapes?",
+    "answer": "res/drawable/."
+  },
+  {
+    "question": "The `strings.xml` file, used for externalizing text, is located in which subdirectory?",
+    "answer": "res/values/."
+  },
+  {
+    "question": "Why is externalizing text into `strings.xml` a critical practice for global scale?",
+    "answer": "It dramatically simplifies the process of localization (translating the app) without requiring code modification."
+  },
+  {
+    "question": "What is a key practice for optimizing mobile UI for touch interaction?",
+    "answer": "Ensuring interactive elements are sufficiently large and have adequate spacing between them to prevent accidental touches."
+  },
+  {
+    "question": "What comprehensive design language from Google emphasizes bold, intentional visuals and consistent UI components?",
+    "answer": "Material Design."
+  },
+  {
+    "question": "What is the name of Apple's set of design principles for the iOS ecosystem, focusing on clarity, deference, and depth?",
+    "answer": "Human Interface Guidelines (HIG)."
+  },
+  {
+    "question": "What attribute in an EditText XML element is used to mask input for passwords?",
+    "answer": "android:inputType=\"textPassword\""
+  },
+  {
+    "question": "To optimize the soft keyboard for numerical entry in an EditText, which attribute value should be set?",
+    "answer": "android:inputType=\"numberDecimal\""
+  },
+  {
+    "question": "In Kotlin/Java, what is a common way to implement behavior for interactive UI components like buttons?",
+    "answer": "By using the `setOnClickListener` event handler."
+  },
+  {
+    "question": "What is the most preferred mechanism for local, structured data storage in mobile applications?",
+    "answer": "SQLite."
+  },
+  {
+    "question": "What is _____? A lightweight, embedded, serverless, transactional SQL database engine ideal for mobile apps.",
+    "answer": "SQLite"
+  },
+  {
+    "question": "What is the primary objective of Data Replication?",
+    "answer": "To ensure redundancy, fault tolerance, and improved data availability by creating multiple static copies of data."
+  },
+  {
+    "question": "_____ focuses on establishing and maintaining consistency between data from multiple, linked sources over time, often in a bi-directional process.",
+    "answer": "Data Synchronization"
+  },
+  {
+    "question": "Which type of mobile app testing focuses on how easy and intuitive the app is to use?",
+    "answer": "Usability Testing."
+  },
+  {
+    "question": "Which type of mobile app testing verifies the app's responsiveness and stability under various loads and conditions?",
+    "answer": "Performance Testing."
+  },
+  {
+    "question": "Which type of mobile app testing ensures that individual blocks of code (functions/methods) work correctly in isolation?",
+    "answer": "Unit Testing."
+  },
+  {
+    "question": "Why is testing on a physical device mandatory for camera functionality?",
+    "answer": "Emulators typically use simulated camera feeds and cannot accurately test physical hardware, focusing mechanisms, or image quality."
+  },
+  {
+    "question": "What is a key limitation of emulators regarding network connectivity?",
+    "answer": "They fail to replicate real-world variability like signal fluctuations, true latency, and handover between Wi-Fi and mobile data."
+  },
+  {
+    "question": "What is the primary diagnostic tool in Android Studio for viewing real-time logs and the stack trace of exceptions when an app crashes?",
+    "answer": "The Logcat window."
+  },
+  {
+    "question": "What tool allows a developer to set breakpoints, step through code execution, and inspect variable values to diagnose a crash?",
+    "answer": "A Debugger."
+  },
+  {
+    "question": "A _____ occurs when an application attempts to modify the user interface from a background thread.",
+    "answer": "CalledFromWrongThreadException"
+  },
+  {
+    "question": "What is a primary security risk when Application Programming Interfaces (APIs) lack adequate authentication or input validation?",
+    "answer": "They can become exploitable entry points, allowing unauthorized access to backend systems and data manipulation."
+  },
+  {
+    "question": "Why is storing unencrypted sensitive data on a device's local storage a security risk?",
+    "answer": "The data becomes vulnerable if the device is compromised, lost, or stolen."
+  },
+  {
+    "question": "What security procedure involves rendering sensitive information unreadable to protect it both at rest and in transit?",
+    "answer": "Data Encryption."
+  },
+  {
+    "question": "What is the initial stage of the formal mobile application development lifecycle?",
+    "answer": "Setup (Planning & Requirements Gathering)."
+  },
+  {
+    "question": "Which stage of the mobile app development lifecycle involves UI/UX prototyping and writing the application's logic?",
+    "answer": "Develop (Design & Implementation)."
+  },
+  {
+    "question": "The final stage of the mobile app lifecycle, which includes preparing a release-ready package, is known as _____.",
+    "answer": "Publish (Deployment & Maintenance)"
+  },
+  {
+    "question": "What mandatory step in preparing an app for release involves using a unique cryptographic key?",
+    "answer": "Generating a signed application package (APK for Android, IPA for iOS)."
+  },
+  {
+    "question": "Besides the app itself, what marketing-related metadata must be prepared for a store listing?",
+    "answer": "Application title, description, keywords, high-quality screenshots, and promotional graphics."
+  },
+  {
+    "question": "What are the two dominant marketplaces for mobile application distribution?",
+    "answer": "The Google Play Store (for Android) and the Apple App Store (for iOS)."
+  },
+  {
+    "question": "The Android platform's enforced modularity through components like Activities and Services allows the OS to do what efficiently?",
+    "answer": "Manage and isolate tasks, which optimizes resource consumption."
+  }
+]
